@@ -1,0 +1,47 @@
+Stream Store Sales & Revenue Analytics Dashboard
+
+
+Project Overview
+
+This interactive Power BI dashboard analyzes sales performance, customer spending, game popularity, and payment preferences for a digital gaming store ("Stream Store"). It provides actionable insights into revenue drivers, discounting, refunds, and regional sales distribution.
+
+Key Metrics & KPIs
+
+• Total Net Revenue: $1.90K
+• Average Discount Rate: 4.04K
+• Refund / Refuse Amounts: 7.49
+
+Dashboard Visuals & Insights
+
+1. Sum of Net Revenue by Customer ID
+	• Identifies top-spending customers (led by C9427047 at 81.72, followed by C1914741 at 53.99), helping to pinpoint high-value accounts for loyalty initiatives.
+2. Top 10 Games by Net Revenue
+	• Ranks the highest-grossing titles, with Mortal Kombat 11, Rust, and Planet Zoo leading overall sales performance.
+3. Revenue by Genre
+	• Breaks down total revenue across five major gaming categories:
+		• Action: 465 (35.7%)
+		• Adventure: 279 (21.4%)
+		• Survival: 269 (20.66%)
+		• Simulation: 146 (11.21%)
+		• RPG: 144 (11.03%)
+4. Net Revenue by State
+	• Tracks geographic revenue contributions using a waterfall chart across key U.S. states (CA, TX, NY, NJ, CO, FL, DE, OR), highlighting California (CA) as the strongest market.
+5. Net Revenue by Payment Method
+	• Displays customer checkout preferences:
+		• Credit Card: 964.11 (50.78%)
+		• PayPal: 447.45 (23.57%)
+		• Steam Wallet: 417.59 (21.99%)
+		• Debit Card: 69.51 (3.66%)
+6. Interactive Slicers
+	• Allows dynamic filtering by Genre, State, Promotion Name, and Net Revenue tiers.
+
+Tools & Technologies Used
+
+• Power BI Desktop: Data modeling, DAX calculations, and interactive dashboard design.
+• Power Query: Data cleaning, transformation, and formatting.
+
+How to Use
+
+1. Download the .pbix file from this repository.
+2. Open it in Power BI Desktop.
+3. Use the top slicers (Genre, State, Promotion Name, and Net Revenue) to filter and explore specific segments of the data.
