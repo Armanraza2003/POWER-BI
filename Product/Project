@@ -1,0 +1,33 @@
+Based on the Fashion Product Overview Power BI dashboard provided, here is a clear breakdown of the data, insights, and visual components:
+
+1. Executive KPIs & Filters
+
+• Total Price Value: 5K (approx. ₹5,000, indicated by the Rupee price tag icon).
+• Total Rating: 289.36 across all listed items.
+• Size Breakdown (Price): Medium (M) leads at 2K, while Large (L) and Small (S) account for 1K each.
+• Interactive Slicers: Filtered by a Rating range of 1.00 to 4.95 and individual Price checkboxes on the right panel.
+
+2. Key Visual Insights
+
+• Brand & Category Wise Price (Clustered Column Chart):
+	• Gucci records the highest single category price value at 659 (Women's Fashion), followed closely by Adidas at 623 (Men's Fashion) and Zara at 594 (Women's Fashion).
+	• Nike dominates Kids' Fashion (541), whereas H&M maintains the most balanced pricing across Men's (380) and Women's (349) categories.
+• Color & Size Wise Price (Stacked Bar Chart):
+	• Yellow generates the highest combined price value (1,244 total), heavily driven by size M (605).
+	• White ranks second, anchored by a strong performance in size L (558), while Black has the lowest overall price total.
+• Brand & Category Wise Rating (Matrix Table):
+	• Zara holds the highest overall cumulative rating (80.43), driven strongly by Women's Fashion (40.09) and Kids' Fashion (27.21).
+	• Gucci ranks second overall (64.12), with Women's Fashion (42.93) being the single highest-rated brand-category intersection in the dataset.
+	• Nike has the lowest cumulative rating (47.21), largely due to a low score in Men's Fashion (7.48).
+• Product Name Wise Price (Donut Chart):
+	• Jeans captures the largest share of the total price value at 26.32% (1K), followed by Shoes at 21.66% (1K) and Dress at 20.09% (1K).
+	• T-shirt (17.4%) and Sweater (14.5%) make up the remaining portion.
+• Product Name & Size Wise Rating (Funnel Chart):
+	• Dress (98.83%) and Sweater (98.61%) achieve the highest relative rating percentages compared to the top baseline (100%), while T-shirt sits lowest at 71.35%.
+
+3. Quick Design & Data Cleanup Tips
+
+If you are preparing this dashboard for a portfolio or presentation:
+• Widen the Matrix Table: The "Total" column on the far right of the Brand & Category Wise Rating table is slightly clipped (8..., 7..., 13..., 28...). Widening that column or reducing font size slightly will keep the totals fully readable.
+• Align Chart Titles: Changing the last chart title to "Product Name Wise Rating" (since the visual only shows product names without size breakdowns) will make the label match the data accurately.
+Would you like me to write a GitHub README summary for this project, or help with formatting and layout improvements to polish the visuals?
