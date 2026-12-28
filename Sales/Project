@@ -1,0 +1,31 @@
+Based on the Coffee Sales Dashboard provided, here is a clear breakdown of the data, insights, and visual components:
+
+1. Executive KPIs & Payment Breakdown
+
+• Total Revenue: 1,15,431.58 (displayed as 115.43K on the Transaction Proportions gauge against a 230.86K target/max scale).
+• Payment Methods (KPI Cards):
+	• Card Transactions: Dominate revenue at 112.2K (approx. 97.2% of total sales).
+	• Cash Transactions: Account for 3.19K (approx. 2.8% of total sales).
+• Single-Item Highlights (Multi-Row Cards): Displays sample/first transaction values of 38.70 for both Latte and Hot Chocolate.
+• Date Slicer: Located on the left panel, showing daily date tiles (e.g., March 2025).
+
+2. Key Visual Insights
+
+• Product & Payment Breakdown (Table Visual):
+	• Latte is the top-performing drink in 2024 via card payments, generating 21,439.78.
+	• Americano with Milk ranks second at 18,918.58 (2024, card), followed by Cappuccino at 13,076.42 (2024, card).
+• Monthly Sales Trend (Line Chart):
+	• Sales climb steeply from January (6.4K) through February (13.2K) to hit a sharp peak in March (17.0K).
+	• Revenue drops noticeably in April (6.7K), recovers modestly in May (9.1K), and gradually tapers off through June (7.8K) and July (6.0K).
+• Sales Per Year (100% Stacked Column Chart):
+	• Compares annual revenue volume between 2024 (85,483.1) and 2025 (29,948.5), highlighting that 2024 accounts for the majority of the recorded dataset.
+
+3. Quick Design & Data Cleanup Tips
+
+If you are preparing this dashboard for a GitHub portfolio or presentation:
+• Fix Title Typo: Update "COFFEE SALES DESHBOARD" in the top banner to "COFFEE SALES DASHBOARD".
+• Improve Chart Readability:
+	• Change the Sales Per Year visual from a 100% Stacked Column Chart to a standard Clustered Column Chart so the bars visually reflect the difference between 85.48K (2024) and 29.95K (2025) instead of both appearing at 100% height.
+	• Lighten the x-axis labels (January–July) on the monthly line chart so they stand out clearly against the dark brown background.
+• Clean Up Card Labels: Rename the card labels from CASH_... and First coffee_na... to clean titles like Card Sales, Cash Sales, and Sample Order Price, and format the date slicer on the left as a compact dropdown or date range slider to save space.
+Would you like a GitHub README.md written for this Coffee Sales dashboard, or help updating the layout and visuals?
